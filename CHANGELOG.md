@@ -6,6 +6,9 @@
 
 **Merged pull requests:**
 
+- Bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 [\#45](https://github.com/buluma/ansible-role-obsproject/pull/45) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Bump ansible/ansible-lint from 26.11.0 to 26.11.1 [\#44](https://github.com/buluma/ansible-role-obsproject/pull/44) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Update CHANGELOG.md [\#43](https://github.com/buluma/ansible-role-obsproject/pull/43) ([github-actions[bot]](https://github.com/apps/github-actions))
 - Regenerate files with ansible-generator [\#42](https://github.com/buluma/ansible-role-obsproject/pull/42) ([buluma](https://github.com/buluma))
 
 ## [v26.11.0](https://github.com/buluma/ansible-role-obsproject/tree/v26.11.0) (2026-11-22)
