@@ -6,6 +6,10 @@
 
 **Merged pull requests:**
 
+- Stop Release Drafter running on Dependabot and Renovate branch pushes [\#47](https://github.com/buluma/ansible-role-obsproject/pull/47) ([buluma](https://github.com/buluma))
+- Bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 [\#45](https://github.com/buluma/ansible-role-obsproject/pull/45) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Bump ansible/ansible-lint from 26.11.0 to 26.11.1 [\#44](https://github.com/buluma/ansible-role-obsproject/pull/44) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Update CHANGELOG.md [\#43](https://github.com/buluma/ansible-role-obsproject/pull/43) ([github-actions[bot]](https://github.com/apps/github-actions))
 - Regenerate files with ansible-generator [\#42](https://github.com/buluma/ansible-role-obsproject/pull/42) ([buluma](https://github.com/buluma))
 
 ## [v26.11.0](https://github.com/buluma/ansible-role-obsproject/tree/v26.11.0) (2026-11-22)
@@ -28,7 +32,6 @@
 
 **Merged pull requests:**
 
-- Bump release-drafter/release-drafter from 7.7.0 to 7.9.0 [\#34](https://github.com/buluma/ansible-role-obsproject/pull/34) ([dependabot[bot]](https://github.com/apps/dependabot))
 - Enable native Dependabot auto-merge with required CI [\#33](https://github.com/buluma/ansible-role-obsproject/pull/33) ([buluma](https://github.com/buluma))
 
 ## [v26.9.0](https://github.com/buluma/ansible-role-obsproject/tree/v26.9.0) (2026-09-06)
@@ -37,6 +40,7 @@
 
 **Merged pull requests:**
 
+- Bump release-drafter/release-drafter from 7.7.0 to 7.9.0 [\#34](https://github.com/buluma/ansible-role-obsproject/pull/34) ([dependabot[bot]](https://github.com/apps/dependabot))
 - ci: exclude EL10 from obsproject molecule matrix [\#31](https://github.com/buluma/ansible-role-obsproject/pull/31) ([buluma](https://github.com/buluma))
 - Bump ansible/ansible-lint from 26.6.0 to 26.8.0 [\#30](https://github.com/buluma/ansible-role-obsproject/pull/30) ([dependabot[bot]](https://github.com/apps/dependabot))
 - Bump release-drafter/release-drafter from 7 to 7.6.0 [\#29](https://github.com/buluma/ansible-role-obsproject/pull/29) ([dependabot[bot]](https://github.com/apps/dependabot))
